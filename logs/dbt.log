@@ -1,0 +1,381 @@
+[0m11:03:48.889102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106d25550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10834f4d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10834f890>]}
+
+
+============================== 11:03:48.893697 | f0b9cfb5-0f7c-4472-9bc1-9c67ee4b8715 ==============================
+[0m11:03:48.893697 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m11:03:48.894114 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'printer_width': '80', 'static_parser': 'True', 'version_check': 'True', 'maximum_seed_size_mib': '1', 'write_json': 'True', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'cache_selected_only': 'False', 'introspect': 'True', 'debug': 'False', 'invocation_command': 'dbt init adventureworks_dbt', 'warn_error': 'None', 'indirect_selection': 'eager', 'quiet': 'False', 'hints_enabled': 'True', 'profiles_dir': '/Users/sandhya/.dbt', 'target_path': 'None', 'log_cache_events': 'False', 'log_format': 'default'}
+[0m11:03:48.894344 [debug] [MainThread]: Tracking: tracking
+[0m11:03:48.907797 [info ] [MainThread]: Creating dbt configuration folder at /Users/sandhya/.dbt
+[0m11:03:48.909561 [debug] [MainThread]: Starter project path: /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m11:03:48.914939 [info ] [MainThread]: Setting up your profile.
+[0m11:04:09.657698 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m11:04:09.658169 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m11:04:09.658402 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m11:05:45.765622 [info ] [MainThread]: Profile adventureworks_dbt written to /Users/sandhya/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m11:05:45.770712 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m11:05:45.771820 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m11:05:45.772238 [info ] [MainThread]: python version: 3.13.3
+[0m11:05:45.772612 [info ] [MainThread]: python path: /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv/bin/python
+[0m11:05:45.772962 [info ] [MainThread]: os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+[0m11:05:45.821641 [info ] [MainThread]: Using profiles dir at /Users/sandhya/.dbt
+[0m11:05:45.822026 [info ] [MainThread]: Using profiles.yml file at /Users/sandhya/.dbt/profiles.yml
+[0m11:05:45.822211 [info ] [MainThread]: Using dbt_project.yml file at /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/adventureworks_dbt/dbt_project.yml
+[0m11:05:45.822996 [info ] [MainThread]: adapter type: snowflake
+[0m11:05:45.823236 [info ] [MainThread]: adapter version: 1.12.5
+[0m11:05:45.887287 [info ] [MainThread]: Configuration:
+[0m11:05:45.887610 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:05:45.887770 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:05:45.887918 [info ] [MainThread]: Required dependencies:
+[0m11:05:45.888148 [debug] [MainThread]: Executing "git --help"
+[0m11:05:45.915705 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:05:45.916477 [debug] [MainThread]: STDERR: "b''"
+[0m11:05:45.916721 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:05:45.916920 [info ] [MainThread]: Connection:
+[0m11:05:45.917135 [info ] [MainThread]:   account: MXUZGSB-PY99666
+[0m11:05:45.917281 [info ] [MainThread]:   user: sandhyagandhi88@gmail.com
+[0m11:05:45.917417 [info ] [MainThread]:   database:     ADVENTUREWORKS_DB
+[0m11:05:45.917549 [info ] [MainThread]:   warehouse:     ADVENTUREWORKS_WH
+[0m11:05:45.917682 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m11:05:45.917812 [info ] [MainThread]:   schema:     DBT_DEV
+[0m11:05:45.917941 [info ] [MainThread]:   authenticator: None
+[0m11:05:45.918073 [info ] [MainThread]:   oauth_client_id: None
+[0m11:05:45.918201 [info ] [MainThread]:   query_tag: None
+[0m11:05:45.918329 [info ] [MainThread]:   client_session_keep_alive: False
+[0m11:05:45.918460 [info ] [MainThread]:   host: None
+[0m11:05:45.918589 [info ] [MainThread]:   port: None
+[0m11:05:45.918714 [info ] [MainThread]:   proxy_host: None
+[0m11:05:45.918845 [info ] [MainThread]:   proxy_port: None
+[0m11:05:45.918970 [info ] [MainThread]:   protocol: None
+[0m11:05:45.919098 [info ] [MainThread]:   connect_retries: 1
+[0m11:05:45.919223 [info ] [MainThread]:   connect_timeout: None
+[0m11:05:45.919350 [info ] [MainThread]:   retry_on_database_errors: False
+[0m11:05:45.919544 [info ] [MainThread]:   retry_all: False
+[0m11:05:45.919729 [info ] [MainThread]:   insecure_mode: False
+[0m11:05:45.919885 [info ] [MainThread]:   reuse_connections: True
+[0m11:05:45.920034 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m11:05:45.920174 [info ] [MainThread]:   workload_identity_provider: None
+[0m11:05:45.920310 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m11:05:45.920452 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m11:05:45.920898 [info ] [MainThread]: Registered adapter: snowflake=1.12.5
+[0m11:05:46.274051 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m11:05:46.276726 [debug] [MainThread]: Using snowflake connection "debug"
+[0m11:05:46.276923 [debug] [MainThread]: On debug: select 1 as id
+[0m11:05:46.277081 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:05:48.117209 [error] [MainThread]: Snowflake login failed message=Incorrect username or password was specified. [25498b2b-1b65-4601-a3c7-17d96aa39d65]
+[0m11:05:48.119644 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m11:05:48.120176 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m11:05:48.138459 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m11:05:48.139210 [info ] [MainThread]: [31m1 check failed:[0m
+[0m11:05:48.139535 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390100 (28000): Failed to login: Login error: Incorrect username or password was specified. [25498b2b-1b65-4601-a3c7-17d96aa39d65], code: 390100
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:05:48.140245 [info ] [MainThread]: Your new dbt project "adventureworks_dbt" was created!
+Initialized new project in /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/adventureworks_dbt/adventureworks_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:05:48.140540 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m11:05:48.353769 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 119.56154, "process_in_blocks": "0", "process_kernel_time": 0.354633, "process_mem_max_rss": "146898944", "process_out_blocks": "0", "process_user_time": 1.274419}
+[0m11:05:48.356237 [debug] [MainThread]: Command `dbt init` succeeded at 11:05:48.355971 after 119.56 seconds
+[0m11:05:48.356895 [debug] [MainThread]: Connection 'debug' was left open.
+[0m11:05:48.357419 [debug] [MainThread]: On debug: No close available on handle
+[0m11:05:48.357977 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ce0640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1082031d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108e0d9d0>]}
+[0m11:05:48.358649 [debug] [MainThread]: Flushing usage events
+[0m11:05:48.535779 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:36:34.949976 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1082e5940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10991f610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10991f750>]}
+
+
+============================== 11:36:34.954186 | 5058790d-04ee-40f7-919b-3e341ca6e03d ==============================
+[0m11:36:34.954186 [info ] [MainThread]: Running with dbt=1.12.7
+[0m11:36:34.954780 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'profiles_dir': '/Users/sandhya/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'indirect_selection': 'eager', 'empty': 'None', 'use_colors': 'True', 'version_check': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt init adventureworks_databricks', 'no_print': 'None', 'debug': 'False', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'quiet': 'False', 'target_path': 'None', 'static_parser': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:36:34.966019 [debug] [MainThread]: Starter project path: /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/include/starter_project
+[0m11:36:34.971781 [info ] [MainThread]: Setting up your profile.
+[0m11:36:45.371725 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m11:36:45.372241 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m11:36:45.372420 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m11:47:56.361490 [info ] [MainThread]: Profile adventureworks_databricks written to /Users/sandhya/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m11:47:56.365916 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m11:47:56.366706 [info ] [MainThread]: dbt version: 1.12.7
+[0m11:47:56.366905 [info ] [MainThread]: python version: 3.13.3
+[0m11:47:56.367060 [info ] [MainThread]: python path: /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/bin/python
+[0m11:47:56.367232 [info ] [MainThread]: os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+[0m11:47:56.405770 [info ] [MainThread]: Using profiles dir at /Users/sandhya/.dbt
+[0m11:47:56.406090 [info ] [MainThread]: Using profiles.yml file at /Users/sandhya/.dbt/profiles.yml
+[0m11:47:56.406262 [info ] [MainThread]: Using dbt_project.yml file at /Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/adventureworks_databricks/dbt_project.yml
+[0m11:47:56.406426 [info ] [MainThread]: adapter type: databricks
+[0m11:47:56.406562 [info ] [MainThread]: adapter version: 1.13.1
+[0m11:47:56.475382 [info ] [MainThread]: Configuration:
+[0m11:47:56.475696 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:47:56.475855 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:47:56.476001 [info ] [MainThread]: Required dependencies:
+[0m11:47:56.476257 [debug] [MainThread]: Executing "git --help"
+[0m11:47:56.508654 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:47:56.509311 [debug] [MainThread]: STDERR: "b''"
+[0m11:47:56.509524 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:47:56.509716 [info ] [MainThread]: Connection:
+[0m11:47:56.509955 [info ] [MainThread]:   host: https://your-workspace.cloud.databricks.com
+[0m11:47:56.510104 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/41a8360fa0fc2ee2
+[0m11:47:56.510237 [info ] [MainThread]:   catalog: workspace
+[0m11:47:56.510368 [info ] [MainThread]:   schema: default
+[0m11:47:56.510852 [info ] [MainThread]: Registered adapter: databricks=1.13.1
+[0m11:47:56.610614 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m11:47:56.611007 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m11:47:58.474947 [info ] [MainThread]: Databricks adapter: SPOG discovery probe to 'https://https://your-workspace.cloud.databricks.com/.well-known/databricks-config' failed after 3 attempts (last error: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //your-workspace.cloud.databricks.com/.well-known/databricks-config (Caused by NameResolutionError("HTTPSConnection(host='https', port=443): Failed to resolve 'https' ([Errno 8] nodename nor servname provided, or not known)"))). Proceeding as a non-SPOG host. If https://your-workspace.cloud.databricks.com is a SPOG (unified) workspace, routing errors may follow; verify network reachability to /.well-known/databricks-config.
+[0m11:47:58.484786 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type=None): no
+[0m11:47:58.485429 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m11:47:58.485837 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.9.0 (supported)
+[0m11:47:58.486216 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.157.0 (supported)
+[0m11:47:58.486881 [debug] [MainThread]: Using databricks connection "debug"
+[0m11:47:58.487585 [debug] [MainThread]: On debug: select 1 as id
+[0m11:47:58.488344 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:50:33.765956 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m11:50:33.797985 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/.asdf/installs/python/3.13.3/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='your-workspace.cloud.databricks.com', port=443): Failed to resolve 'your-workspace.cloud.databricks.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='your-workspace.cloud.databricks.com', port=443): Max retries exceeded with url: /.well-known/databricks-config (Caused by NameResolutionError("HTTPSConnection(host='your-workspace.cloud.databricks.com', port=443): Failed to resolve 'your-workspace.cloud.databricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/retries.py", line 38, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/_base_client.py", line 311, in _perform
+    response = self._session.request(
+        method,
+    ...<8 lines>...
+        timeout=self._http_timeout_seconds,
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='your-workspace.cloud.databricks.com', port=443): Max retries exceeded with url: /.well-known/databricks-config (Caused by NameResolutionError("HTTPSConnection(host='your-workspace.cloud.databricks.com', port=443): Failed to resolve 'your-workspace.cloud.databricks.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/cli/requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/cli/requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/cli/main.py", line 504, in init
+    results = task.run()
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/task/init.py", line 364, in run
+    debug_success = self._run_debug()
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/task/init.py", line 297, in _run_debug
+    return debug_task.run()
+           ~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/task/debug.py", line 144, in run
+    connection_status = self.test_connection()
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/task/debug.py", line 465, in test_connection
+    connection_result = self.attempt_connection(self.profile)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/task/debug.py", line 443, in attempt_connection
+    adapter.debug_query()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/impl.py", line 1221, in debug_query
+    self.execute("select 1 as id")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/impl.py", line 553, in execute
+    return super().execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt_common/record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/base/impl.py", line 523, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/connections.py", line 385, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/connections.py", line 357, in add_query
+    handle: DatabricksHandle = connection.handle
+                               ^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/contracts/connection.py", line 96, in handle
+    self._handle.resolve(self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/contracts/connection.py", line 120, in resolve
+    return self.opener(connection)
+           ~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/connections.py", line 546, in open
+    return cls.retry_connection(
+           ~~~~~~~~~~~~~~~~~~~~^
+        connection,
+        ^^^^^^^^^^^
+    ...<4 lines>...
+        retry_timeout=(timeout if timeout is not None else exponential_backoff),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/base/connections.py", line 237, in retry_connection
+    connection.handle = connect()
+                        ~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/connections.py", line 514, in connect
+    conn = DatabricksHandle.from_connection_args(
+        conn_args,
+        is_cluster_http_path(databricks_connection.http_path, creds.cluster_id),
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/handle.py", line 284, in from_connection_args
+    conn = dbsql.connect(**conn_args)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/__init__.py", line 93, in connect
+    return Connection(server_hostname, http_path, access_token, **kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/client.py", line 420, in __init__
+    self.session = self._open_session_with_reyden_fallback(
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        server_hostname,
+        ^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        kwargs,
+        ^^^^^^^
+    )
+    ^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/client.py", line 621, in _open_session_with_reyden_fallback
+    return build_session(kwargs)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/client.py", line 564, in build_session
+    self.session = Session(
+                   ~~~~~~~^
+        server_hostname,
+        ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        **session_kwargs,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/session.py", line 149, in __init__
+    self.auth_provider = get_python_sql_connector_auth_provider(
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        server_hostname, http_client=self.http_client, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/auth/auth.py", line 136, in get_python_sql_connector_auth_provider
+    return get_auth_provider(cfg, http_client)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/auth/auth.py", line 19, in get_auth_provider
+    base_provider = ExternalAuthProvider(cfg.credentials_provider)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sql/auth/authenticators.py", line 151, in __init__
+    self._header_factory = credentials_provider()
+                           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/credentials.py", line 507, in inner
+    return self.header_factory
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/credentials.py", line 513, in header_factory
+    header_factory = self._ensure_config()._header_factory
+                     ~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/credentials.py", line 447, in _ensure_config
+    self._config = self.authenticate_with_pat()
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/dbt/adapters/databricks/credentials.py", line 376, in authenticate_with_pat
+    return Config(**self._config_kwargs(host=self.host, token=self.token))
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/config.py", line 327, in __init__
+    self._resolve_host_metadata()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/config.py", line 656, in _resolve_host_metadata
+    meta = get_host_metadata(self.host, client=client)
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/oauth.py", line 482, in get_host_metadata
+    resp = client.do("GET", f"{host}/.well-known/databricks-config")
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/_base_client.py", line 220, in do
+    response = call(
+        method,
+    ...<7 lines>...
+        auth=auth,
+    )
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/retries.py", line 65, in wrapper
+    clock.sleep(sleep + random())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/sandhya/Documents/GitHub/legacy-warehouse-modernization/.venv-databricks/lib/python3.13/site-packages/databricks/sdk/clock.py", line 48, in sleep
+    time.sleep(seconds)
+    ~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt
+
+[0m11:50:33.813150 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 725.0588, "process_in_blocks": "0", "process_kernel_time": 0.54542, "process_mem_max_rss": "250839040", "process_out_blocks": "0", "process_user_time": 2.064133}
+[0m11:50:33.814331 [debug] [MainThread]: Command `dbt init` failed at 11:50:33.814223 after 725.06 seconds
+[0m11:50:33.814741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11213e650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112131a30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111f63f00>]}
+[0m11:50:33.815113 [debug] [MainThread]: Flushing usage events
+[0m11:50:33.958843 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:51:23.545090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108dc1940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3fb610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3fb750>]}
+
+
+============================== 11:51:23.549395 | 1cbb45f6-6adf-4a73-a108-d16fbc337404 ==============================
+[0m11:51:23.549395 [info ] [MainThread]: Running with dbt=1.12.7
+[0m11:51:23.549754 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'debug': 'False', 'introspect': 'True', 'target_path': 'None', 'empty': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'static_parser': 'True', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'invocation_command': 'dbt init adventureworks_databricks', 'profiles_dir': '/Users/sandhya/.dbt', 'no_print': 'None', 'printer_width': '80', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'partial_parse': 'True', 'quiet': 'False', 'warn_error': 'None', 'log_format': 'default'}
+[0m11:51:23.560631 [info ] [MainThread]: A project called adventureworks_databricks already exists here.
+[0m11:51:23.562357 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.07700204, "process_in_blocks": "0", "process_kernel_time": 0.201432, "process_mem_max_rss": "120668160", "process_out_blocks": "0", "process_user_time": 0.88222}
+[0m11:51:23.562693 [debug] [MainThread]: Command `dbt init` succeeded at 11:51:23.562625 after 0.08 seconds
+[0m11:51:23.562890 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a42efd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a287e30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a44d260>]}
+[0m11:51:23.563101 [debug] [MainThread]: Flushing usage events
+[0m11:51:23.677856 [debug] [MainThread]: An error was encountered while trying to flush usage events

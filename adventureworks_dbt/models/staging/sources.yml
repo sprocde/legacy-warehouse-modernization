@@ -1,0 +1,35 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ADVENTUREWORKS_DB
+    schema: RAW
+    tables:
+      - name: DIMACCOUNT
+      - name: DIMCURRENCY
+      - name: DIMCUSTOMER
+      - name: DIMDATE
+      - name: DIMDEPARTMENTGROUP
+      - name: DIMEMPLOYEE
+      - name: DIMGEOGRAPHY
+      - name: DIMORGANIZATION
+      - name: DIMPRODUCT
+      - name: DIMPRODUCTCATEGORY
+      - name: DIMPRODUCTSUBCATEGORY
+      - name: DIMPROMOTION
+      - name: DIMRESELLER
+      - name: DIMSALESREASON
+      - name: DIMSALESTERRITORY
+      - name: DIMSCENARIO
+      - name: FACTADDITIONALINTERNATIONALPRODUCTDESCRIPTION
+      - name: FACTCALLCENTER
+      - name: FACTCURRENCYRATE
+      - name: FACTFINANCE
+      - name: FACTINTERNETSALES
+      - name: FACTINTERNETSALESREASON
+      - name: FACTPRODUCTINVENTORY
+      - name: FACTRESELLERSALES
+      - name: FACTSALESQUOTA
+      - name: FACTSURVEYRESPONSE
+      - name: NEWFACTCURRENCYRATE
+      - name: PROSPECTIVEBUYER

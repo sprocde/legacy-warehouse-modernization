@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: adventureworks
+    catalog: workspace
+    schema: default
+    tables:
+      - name: gold_sales_by_territory

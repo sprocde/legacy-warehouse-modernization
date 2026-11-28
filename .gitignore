@@ -1,0 +1,55 @@
+# Python environments
+.venv/
+.venv-databricks/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+profiles.yml
+.dbt/
+airflow/.dbt/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/airflow-webserver.pid
+airflow/.local/
+
+# SQL Server
+docker/sqlserver/data/
+*.mdf
+*.ldf
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+
+# Data
+data/raw/
+data/processed/
+data/bronze/
+data/silver/
+data/gold/
+*.parquet
+*.csv
+
+# Databricks
+.databricks/
+**/.databricks/
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log

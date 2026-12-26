@@ -1,4 +1,4 @@
-Welcome to your new dbt project!
+source .venv/bin/activateWelcome to your new dbt project!
 
 ### Using the starter project
 
